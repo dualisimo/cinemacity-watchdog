@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-11T18:12:09",
+ "updated": "2026-12-12T04:11:05",
  "events": {
-  "295791": {
-   "id": "295791",
-   "film": "Odyssea",
-   "filmLink": "https://www.cinemacity.cz/films/odyssea/7268s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-11T20:00:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "15-plus",
-    "2d",
-    "70-mm",
-    "drama",
-    "first-subbed-lang-cs",
-    "history",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/295791",
-   "soldOut": false
-  },
   "295792": {
    "id": "295792",
    "film": "Odyssea",
